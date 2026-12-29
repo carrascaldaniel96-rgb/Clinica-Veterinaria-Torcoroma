@@ -1,0 +1,6 @@
+{
+  "name": "Clínica Veterinaria Torcoroma",
+  "description": "Sistema de gestión integral para Clínica Veterinaria Torcoroma: panel financiero y clínico, pacientes, historias clínicas, peluquería, inventario y caja diaria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
